@@ -8,3 +8,5 @@
 ## References:
 
 - [USP class](https://www.ime.usp.br/~song/mac344/oc-risc-mac344.pdf)
+- [Stack Overflow](https://pt.stackoverflow.com/a/320295)
+- [Registradores de Propósito Geral](http://eaulas.usp.br/portal/video.action?idItem=11908)
