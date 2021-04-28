@@ -4,7 +4,7 @@
 
 ## RISC vs CISC
 
-- CISC: Compiler                      -> Processor (Greater complexity)
+- CISC: Compiler -> Processor (Greater complexity)
 - RISC: Compiler (Greater complexity) -> Processor
 
 ## ARM Processors vs Intel Processors
